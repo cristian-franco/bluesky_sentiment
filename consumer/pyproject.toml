@@ -1,0 +1,13 @@
+[project]
+name = "bluesky-consumer"
+version = "0.1.0"
+requires-python = ">=3.11, <3.14"
+dependencies = [
+    "atproto>=0.0.54",
+    "kafka-python>=2.0.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
