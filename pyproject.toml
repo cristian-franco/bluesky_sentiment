@@ -1,0 +1,33 @@
+[project]
+name = "bluesky-sentiment"
+version = "0.1.0"
+requires-python = ">=3.11, <3.14"
+dependencies = [
+    # Consumer
+    "atproto>=0.0.54",
+    "kafka-python>=2.0.2",
+    # Spark
+    "pyspark>=3.5.0",
+    "delta-spark>=3.1.0",
+    # NLP / ML
+    "transformers>=4.40.0",
+    "torch>=2.2.0",
+    "vaderSentiment>=3.3.2",
+    "bertopic>=0.16.0",
+    "spacy>=3.7.0",
+    # Dashboard
+    "streamlit>=1.35.0",
+    "plotly>=5.22.0",
+    "pandas>=2.2.0",
+    # Storage
+    "supabase>=2.4.0",
+    # Utilities
+    "python-dotenv>=1.0.0",
+    "langdetect>=1.0.9",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.0.0",
+    "ipykernel>=6.0.0",
+]
