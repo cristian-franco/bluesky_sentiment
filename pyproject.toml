@@ -3,12 +3,6 @@ name = "bluesky-sentiment"
 version = "0.1.0"
 requires-python = ">=3.11, <3.14"
 dependencies = [
-    # Consumer
-    "atproto>=0.0.54",
-    "kafka-python>=2.0.2",
-    # Spark
-    "pyspark>=3.5.0",
-    "delta-spark>=3.1.0",
     # NLP / ML
     "transformers>=4.40.0",
     "torch>=2.2.0",
@@ -30,4 +24,11 @@ dependencies = [
 dev = [
     "jupyter>=1.0.0",
     "ipykernel>=6.0.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "bluesky-consumer",
+    "dashboard",
+    "spark",
 ]
